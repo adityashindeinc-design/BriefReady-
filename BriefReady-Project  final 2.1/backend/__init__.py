@@ -1,0 +1,1 @@
+"""BriefReady Flask backend."""
