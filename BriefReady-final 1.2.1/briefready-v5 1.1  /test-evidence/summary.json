@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-29",
+  "local_regression_tests": {
+    "passed": 6,
+    "failed": 0,
+    "modules": [
+      "test_client_requirements (29 cases)",
+      "test_app",
+      "test_research",
+      "test_features",
+      "test_security",
+      "test_languages"
+    ],
+    "client_message_cases_passed": 29
+  },
+  "synthetic_input_pdfs": [
+    {
+      "file": "urban-tree-shading.pdf",
+      "pages": 3
+    },
+    {
+      "file": "small-business-battery-pilot.pdf",
+      "pages": 3
+    },
+    {
+      "file": "accessible-form-usability.pdf",
+      "pages": 3
+    }
+  ],
+  "hindi_pdf": {
+    "generated": true,
+    "pages": 1,
+    "rendered_screenshot": "screenshots/hindi-pdf-page1.png"
+  },
+  "public_site_checks": {
+    "homepage_loaded": true,
+    "healthz": "ok",
+    "readyz": "ok"
+  },
+  "fly_configuration": {
+    "manifest_app": "briefreadyfinal",
+    "SITE_URL": "https://briefreadyfinal.fly.dev",
+    "TRUSTED_PROXIES": 1,
+    "DB_PATH": "/data/briefready.db",
+    "mount_destination": "/data",
+    "local_manifest_consistent": true,
+    "live_volume_attachment_and_restart_persistence": "not verified; Fly CLI unavailable",
+    "deployment_performed": false
+  },
+  "documentation_claims": {
+    "ci_configured": false,
+    "render_deployed": false,
+    "fly_public_site_and_health_endpoints": "observed",
+    "hindi_pdf_visual_output": "verified with local rendered screenshot",
+    "real_gemini_output": "not verified"
+  },
+  "live_gemini": {
+    "status": "not_run",
+    "reason": "No local API key is configured; the key shared in chat must be rotated and set through Fly Secrets before live API calls.",
+    "tests_expected": 9
+  },
+  "screenshots": [
+    "screenshots/fly-homepage.png",
+    "screenshots/hindi-pdf-page1.png"
+  ],
+  "secrets_saved": false
+}

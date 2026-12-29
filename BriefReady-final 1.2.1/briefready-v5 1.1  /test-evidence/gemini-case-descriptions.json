@@ -1,0 +1,60 @@
+{
+  "topics": [
+    {
+      "id": "urban-heat-topic",
+      "prompt": "Explain evidence-supported ways urban tree canopy can affect heat exposure; do not invent statistics or citations."
+    },
+    {
+      "id": "solar-storage-topic",
+      "prompt": "Describe benefits, limitations, and decision factors for small-business solar battery storage; label uncertainty and avoid unsupported figures."
+    },
+    {
+      "id": "accessible-forms-topic",
+      "prompt": "Summarize practical, established accessibility considerations for online forms; distinguish standards from general advice and do not invent citations."
+    }
+  ],
+  "pdfs": [
+    {
+      "file": "urban-tree-shading.pdf",
+      "pages": 3,
+      "research_prompt": "Summarize the synthetic urban tree-shading pilot. Keep the reported measurements separate from interpretation.",
+      "expected_source_facts": [
+        "32",
+        "41"
+      ],
+      "workflows": [
+        "research extraction",
+        "Make My Version"
+      ]
+    },
+    {
+      "file": "small-business-battery-pilot.pdf",
+      "pages": 3,
+      "research_prompt": "Summarize the synthetic small-business battery pilot, preserving test conditions and limitations.",
+      "expected_source_facts": [
+        "12",
+        "8"
+      ],
+      "workflows": [
+        "research extraction",
+        "Make My Version"
+      ]
+    },
+    {
+      "file": "accessible-form-usability.pdf",
+      "pages": 3,
+      "research_prompt": "Summarize the synthetic accessible online-form usability test and clearly identify its limits.",
+      "expected_source_facts": [
+        "18",
+        "24",
+        "12"
+      ],
+      "workflows": [
+        "research extraction",
+        "Make My Version"
+      ]
+    }
+  ],
+  "expected_live_api_requests": 9,
+  "status": "not run"
+}

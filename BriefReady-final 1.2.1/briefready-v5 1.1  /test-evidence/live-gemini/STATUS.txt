@@ -1,0 +1,5 @@
+Live Gemini tests not run.
+
+Reason: no local GEMINI_API_KEY is configured, Fly Secrets are not accessible from this environment, and the key pasted into chat must be revoked and replaced before use.
+The opt-in test runner is tests/live_gemini_e2e.py. It requires a safely configured deployed app and an explicit RUN_LIVE_GEMINI_TESTS=YES.
+No live response or successful Gemini screenshot is claimed by this evidence folder.
